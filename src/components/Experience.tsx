@@ -6,7 +6,7 @@ const experiences = [
     company: "NIT Calicut",
     department: "Centre for Career Development, Electrical Engineering",
     type: "Research Internship",
-    duration: "May 2026 -- Present",
+    duration: "May 2026 -- Jul 2026",
     period: "2 months",
     location: "Kozhikode, Kerala, India",
     mode: "On-site",
@@ -20,7 +20,7 @@ const experiences = [
       "Building hands-on depth in robotics, autonomous systems, and control engineering.",
     ],
     active: true,
-    driveLink: "", // paste NIT Calicut internship certificate/offer letter Drive link here
+    driveLink: "https://drive.google.com/file/d/1p0Mr2ge-f5YPxh5d95MMewI85mfG7u9r/view?usp=sharing", 
   },
   {
     title: "Solar and Water Systems Intern",
