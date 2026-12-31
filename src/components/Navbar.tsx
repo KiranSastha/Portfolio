@@ -186,20 +186,6 @@ const Navbar = () => {
 
                 <div className="h-px w-full" style={{ background: "rgba(255,255,255,0.06)" }} />
 
-                <div
-                  className="inline-flex items-center gap-2 text-xs px-3 py-1.5 rounded-full border self-start"
-                  style={{
-                    borderColor: "rgba(245,200,66,0.25)",
-                    color: "#f5c842",
-                    background: "rgba(245,200,66,0.06)",
-                  }}
-                >
-                  <span className="dot-breathe w-1.5 h-1.5 rounded-full bg-yellow-400" />
-                  <span className="tracking-wider uppercase" style={{ fontSize: "10px" }}>
-                    Intern @ NIT Calicut
-                  </span>
-                </div>
-
                 <a
                   href="/resume.pdf"
                   target="_blank"
