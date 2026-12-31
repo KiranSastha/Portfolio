@@ -19,7 +19,7 @@ const experiences = [
       "Performing hardware-in-the-loop validation of developed solutions under the guidance of Dr. Rahul Radhakrishnan.",
       "Building hands-on depth in robotics, autonomous systems, and control engineering.",
     ],
-    active: true,
+    active: false,
     driveLink: "https://drive.google.com/file/d/1p0Mr2ge-f5YPxh5d95MMewI85mfG7u9r/view?usp=sharing", 
   },
   {
