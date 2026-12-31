@@ -2,6 +2,22 @@ import { motion } from "framer-motion";
 
 const certifications = [
   {
+    date: "07/2026 - 10/2026",
+    title: "Microrobotics",
+    provider: "NPTEL - IIT Indore",
+    tag: "Robotics",
+    color: "#9ae6b4",
+    driveLink: "https://drive.google.com/file/d/14cShm4BxBaZlhrATfC9_Dy8ACf8uXzuW/view?usp=sharing",
+  },
+  {
+    date: "07/2026 - 10/2026",
+    title: "Fundamentals of Additive Manufacturing Technologies",
+    provider: "NPTEL - IIT Guwahati",
+    tag: "Manufacturing",
+    color: "#fc814a",
+    driveLink: "https://drive.google.com/file/d/177I-NpxYI36_oq1jlkM1SnMtsFshDwiO/view?usp=sharing",
+  },
+  {
     date: "01/2026 - 04/2026",
     title: "Introduction to Internet of Things",
     provider: "NPTEL",
@@ -26,6 +42,14 @@ const certifications = [
     driveLink: "https://drive.google.com/file/d/1nTjavTbOKYBhBO6M0hjQI_HfAGo7O8xu/view?usp=sharing",
   },
   {
+    date: "2025",
+    title: "Industrial Robotics & Automation",
+    provider: "ABB / AMS",
+    tag: "Robotics",
+    color: "#9ae6b4",
+    driveLink: "",
+  },
+  {
     date: "09/2025",
     title: "OpenCV Bootcamp",
     provider: "OpenCV University",
@@ -39,7 +63,7 @@ const certifications = [
     provider: "Study World College of Engineering",
     tag: "Embedded & IoT",
     color: "#f5c842",
-    driveLink: "nnn",
+    driveLink: "",
   },
   {
     date: "02/2025",
@@ -60,7 +84,7 @@ const certifications = [
   {
     date: "08/2024 - 11/2024",
     title: "Operating Systems",
-    provider: "Coursera -- Google",
+    provider: "Coursera - Google",
     tag: "Systems",
     color: "#9ae6b4",
     driveLink: "https://drive.google.com/file/d/1DbKh3guOISmzogGNB80lLlihedJxvDyN/view?usp=sharing",
@@ -68,7 +92,7 @@ const certifications = [
   {
     date: "03/2024 - 06/2024",
     title: "Supervised Machine Learning",
-    provider: "Coursera -- DeepLearning.AI",
+    provider: "Coursera - DeepLearning.AI",
     tag: "Machine Learning",
     color: "#c084fc",
     driveLink: "https://drive.google.com/file/d/1r2itdvRYeOYVKKX2vhCnEQTYyJWRsB5A/view?usp=sharing",
@@ -81,7 +105,7 @@ const events = [
     title: "ICATS'25 International Conference",
     provider: "Paavai Engineering College, Namakkal",
     description:
-      "Presented the Smart Fertilizer Application System Using Machine Learning -- CNN-based plant disease detection with IoT-enabled automation.",
+      "Presented the Smart Fertilizer Application System Using Machine Learning - CNN-based plant disease detection with IoT-enabled automation.",
     type: "Conference",
     color: "#f5c842",
     driveLink: "", // paste certificate/participation letter Drive link here
@@ -91,7 +115,7 @@ const events = [
     title: "Techfinix'24 Technical Symposium",
     provider: "Paavai Engineering College, Namakkal",
     description:
-      "Presented the Alignment of Solar Panel using Hydraulics -- autonomous hydraulic actuation and efficiency-oriented solar tracking.",
+      "Presented the Alignment of Solar Panel using Hydraulics - autonomous hydraulic actuation and efficiency-oriented solar tracking.",
     type: "Symposium",
     color: "#63b3ed",
     driveLink: "",
@@ -151,7 +175,7 @@ const Achievements = () => {
           className="text-xs uppercase tracking-widest mb-4"
           style={{ color: "#f5c842" }}
         >
-          -- Achievements
+          Achievements
         </motion.p>
 
         {/* Heading */}
@@ -186,7 +210,7 @@ const Achievements = () => {
           viewport={{ once: true }}
           className="mb-16"
         >
-          <p className="text-xs uppercase tracking-widest text-gray-600 mb-6">
+          <p className="text-xs uppercase tracking-widest text-gray-400 mb-6">
             Events & Presentations
           </p>
           <div className="grid md:grid-cols-2 gap-4">
@@ -231,13 +255,13 @@ const Achievements = () => {
                     >
                       {item.type}
                     </span>
-                    <span className="text-xs text-gray-600">{item.date}</span>
+                    <span className="text-xs text-gray-400">{item.date}</span>
                   </div>
                   <h4 className="text-sm font-semibold mb-1" style={{ color: "#f0ece0" }}>
                     {item.title}
                   </h4>
                   <p className="text-xs text-gray-500 mb-2">{item.provider}</p>
-                  <p className="text-xs text-gray-600 leading-relaxed mb-3">
+                  <p className="text-xs text-gray-400 leading-relaxed mb-3">
                     {item.description}
                   </p>
                   {/* Certificate button — only shows when driveLink is set */}
@@ -278,7 +302,7 @@ const Achievements = () => {
           transition={{ duration: 0.5, delay: 0.15 }}
           viewport={{ once: true }}
         >
-          <p className="text-xs uppercase tracking-widest text-gray-600 mb-6">
+          <p className="text-xs uppercase tracking-widest text-gray-400 mb-6">
             Certifications & Training
           </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -322,7 +346,7 @@ const Achievements = () => {
 
                 <div className="mt-auto space-y-2">
                   <p className="text-xs text-gray-500">{item.provider}</p>
-                  <p className="text-xs text-gray-700">{item.date}</p>
+                  <p className="text-xs text-gray-500">{item.date}</p>
 
                   {/* Certificate button — only shows when driveLink is set */}
                   {item.driveLink && (
