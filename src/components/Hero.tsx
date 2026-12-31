@@ -1,6 +1,8 @@
 import { motion, useScroll, useTransform } from "framer-motion";
 import ParticleField from "./ParticleField";
-import RobotModel from "./RobotModel";
+import { lazy, Suspense } from "react";
+
+const RobotModel = lazy(() => import("./RobotModel"));
 import { TypeAnimation } from "react-type-animation";
 
 const Hero = () => {
@@ -36,24 +38,12 @@ const Hero = () => {
         </svg>
       ),
     },
-    {
-      label: "Portfolio",
-      href: "https://www.kiransk.me",
-      icon: (
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-          <circle cx="12" cy="12" r="10" />
-          <line x1="2" y1="12" x2="22" y2="12" />
-          <path d="M12 2a15 15 0 0 1 0 20" />
-          <path d="M12 2a15 15 0 0 0 0 20" />
-        </svg>
-      ),
-    },
   ];
 
   const stats = [
-    { num: "5", label: "Projects Built" },
-    { num: "2", label: "Internships" },
-    { num: "6", label: "Certifications" },
+    { num: "15%", label: "Less mapping error" },
+    { num: "20%", label: "Faster path computation" },
+    { num: "92%", label: "Face recognition accuracy" },
   ];
 
   return (
@@ -113,7 +103,7 @@ const Hero = () => {
             }}
           >
             <span className="dot-breathe inline-block w-1.5 h-1.5 rounded-full bg-yellow-400" />
-            Research Intern @ NIT Calicut &nbsp;|&nbsp; Open to Work
+            Graduating May 2027 &nbsp;|&nbsp; Open to robotics &amp; embedded roles
           </motion.div>
 
           {/* Specialty Tags */}
@@ -123,7 +113,7 @@ const Hero = () => {
             transition={{ duration: 0.6, delay: 0.05 }}
             className="uppercase tracking-widest text-gray-500 text-xs mb-5"
           >
-            Robotics &nbsp;•&nbsp; Embedded Systems &nbsp;•&nbsp; SLAM &nbsp;•&nbsp; PCB Design &nbsp;•&nbsp; Automation
+            Robotics &nbsp;•&nbsp; Embedded Systems &nbsp;•&nbsp; SLAM &nbsp;•&nbsp; ROS2 &nbsp;•&nbsp; Automation
           </motion.p>
 
           {/* Name */}
@@ -144,7 +134,7 @@ const Hero = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.18 }}
             className="mt-2 text-xs uppercase tracking-widest"
-            style={{ color: "#444" }}
+            style={{ color: "#9ca3af" }}
           >
             B.E Mechatronics Engineering &nbsp;·&nbsp; Paavai Engineering College &nbsp;·&nbsp; Class of 2027
           </motion.p>
@@ -168,7 +158,7 @@ const Hero = () => {
                 2000,
                 "Automation & Control",
                 2000,
-                "PCB & Hardware",
+                "Computer Vision",
                 2000,
               ]}
               speed={60}
@@ -183,7 +173,7 @@ const Hero = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.35 }}
             className="mt-4 text-base md:text-lg font-light italic"
-            style={{ color: "#555" }}
+            style={{ color: "#9ca3af" }}
           >
             "Engineering intelligence into machines — from sensor to system."
           </motion.p>
@@ -195,9 +185,9 @@ const Hero = () => {
             transition={{ duration: 0.6, delay: 0.42 }}
             className="mt-4 max-w-lg text-sm font-light leading-relaxed text-gray-500"
           >
-            Mechatronics undergrad currently implementing SLAM for wheeled mobile
-            robots at NIT Calicut. Hands-on experience in robotics, embedded systems,
-            and sensor-based automation. Presented at ICATS&apos;25 and Techfinix&apos;24.
+            I build ROS2 robots and test them on real hardware. As a research
+            intern at NIT Calicut, I cut TurtleBot3 mapping error by 15% and path
+            computation time by 20%.
           </motion.p>
 
           {/* Accent Divider */}
@@ -267,7 +257,7 @@ const Hero = () => {
                 target={label === "Email" ? undefined : "_blank"}
                 rel="noopener noreferrer"
                 aria-label={label}
-                className="text-gray-600 transition-all duration-200 hover:text-yellow-400 hover:-translate-y-0.5"
+                className="text-gray-400 transition-all duration-200 hover:text-yellow-400 hover:-translate-y-0.5"
               >
                 {icon}
               </a>
@@ -292,9 +282,8 @@ const Hero = () => {
                 )}
                 <div className="text-3xl font-bold" style={{ color: "#f0ece0" }}>
                   {num}
-                  <span className="text-yellow-400">+</span>
                 </div>
-                <div className="text-xs uppercase tracking-widest text-gray-600 mt-1">
+                <div className="text-xs uppercase tracking-widest text-gray-400 mt-1">
                   {label}
                 </div>
               </div>
@@ -306,7 +295,9 @@ const Hero = () => {
 
         {/* 3D Robot — right side */}
         <div className="hidden lg:flex flex-1 items-center justify-center" style={{ height: "500px" }}>
-          <RobotModel />
+          {window.innerWidth >= 1024 && (
+            <Suspense fallback={null}><RobotModel /></Suspense>
+          )}
         </div>
 
       </div>
@@ -317,7 +308,7 @@ const Hero = () => {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 1.2 }}
-        className="absolute bottom-14 left-[7vw] flex items-center gap-3 text-gray-600 text-xs uppercase tracking-widest"
+        className="absolute bottom-14 left-[7vw] flex items-center gap-3 text-gray-400 text-xs uppercase tracking-widest"
       >
         <div className="relative w-10 h-px overflow-hidden bg-gray-800">
           <motion.div
