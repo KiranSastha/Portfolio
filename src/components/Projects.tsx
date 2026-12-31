@@ -4,6 +4,17 @@ import useTilt from "../hooks/useTilt";
 
 const projects = [
   {
+    title: "Drainage Blockage Detection Robot",
+    tag: "Embedded & IoT",
+    status: "In progress",
+    result: "Final year capstone",
+    description: "Autonomous rover being designed to inspect underground drains and raise real-time blockage alerts.",
+    problem: "Underground drainage is confined and hard to inspect, so blockages are difficult to locate.",
+    solution: "Combines ultrasonic and vision-based detection with ROS2 navigation and sensor fusion.",
+    tech: ["ROS2", "ESP32", "Arduino", "Camera", "Python", "Embedded C"],
+    highlights: ["Designing the rover and alert system", "Implementing navigation for confined spaces"],
+  },
+    {
     title: "SLAM with Hardware Validation",
     tag: "Robotics & Navigation",
     result: "15% less mapping error, 20% faster path computation",
@@ -14,17 +25,6 @@ const projects = [
     tech: ["ROS2 Jazzy", "Navigation2", "EKF", "PCL", "Gazebo", "RViz2", "TurtleBot3"],
     highlights: ["Mapping error reduced by 15% through EKF tuning", "Path computation time reduced by 20% in Gazebo", "Validated on physical hardware"],
     github: "https://github.com/KiranSastha/SLAM-Wheeled-Robot",
-  },
-  {
-    title: "Drainage Blockage Detection Robot",
-    tag: "Embedded & IoT",
-    status: "In progress",
-    result: "Final year capstone",
-    description: "Autonomous rover being designed to inspect underground drains and raise real-time blockage alerts.",
-    problem: "Underground drainage is confined and hard to inspect, so blockages are difficult to locate.",
-    solution: "Combines ultrasonic and vision-based detection with ROS2 navigation and sensor fusion.",
-    tech: ["ROS2", "ESP32", "Arduino", "Camera", "Python", "Embedded C"],
-    highlights: ["Designing the rover and alert system", "Implementing navigation for confined spaces"],
   },
   {
     title: "iAttend",
