@@ -4,33 +4,57 @@ import useTilt from "../hooks/useTilt";
 
 const projects = [
   {
-    title: "SLAM for Wheeled Mobile Robots",
+    title: "SLAM with Hardware Validation",
     tag: "Robotics & Navigation",
-    description:
-      "Implementing Simultaneous Localization and Mapping for wheeled mobile robots at NIT Calicut -- covering map building, path planning, obstacle avoidance, and hardware validation.",
-    problem:
-      "Mobile robots operating in unknown environments need to simultaneously build a map and localize themselves within it -- a core unsolved challenge in autonomous navigation.",
-    solution:
-      "Developing and validating a SLAM algorithm on a physical wheeled robot platform under Dr. Rahul Radhakrishnan at NIT Calicut. Covers map building, localization, path planning with obstacle avoidance, and real-time motion control.",
-    role:
-      "Implementing the full SLAM pipeline -- from sensor data acquisition and map building to path planning logic and hardware-in-the-loop validation on a physical robot platform.",
-    tech: ["ROS2", "SLAM", "Python", "Robot Perception", "Embedded Control", "Path Planning"],
-    highlights: [
-      "Full SLAM pipeline: map building, localization, and path planning",
-      "Obstacle avoidance integrated into navigation stack",
-      "Hardware-in-the-loop validation on physical wheeled robot",
-      "Mentored by Dr. Rahul Radhakrishnan, Electrical Engineering, NIT Calicut",
-      "Part of NIT Calicut Summer Internship Programme 2026",
-    ],
-    status: "Ongoing",
+    result: "15% less mapping error, 20% faster path computation",
+    description: "ROS2 SLAM, localization and navigation for TurtleBot3, built at NIT Calicut and validated on physical hardware.",
+    problem: "A mobile robot in an unknown space has to map it, localize itself and plan a safe path at the same time.",
+    solution: "Tuned an Extended Kalman Filter in the SLAM pipeline, optimized A* and DWA planners in Navigation2, and used PCL on LiDAR data for real-time obstacle detection.",
+    role: "Research intern, Electrical Engineering Department, May to Jul 2026.",
+    tech: ["ROS2 Jazzy", "Navigation2", "EKF", "PCL", "Gazebo", "RViz2", "TurtleBot3"],
+    highlights: ["Mapping error reduced by 15% through EKF tuning", "Path computation time reduced by 20% in Gazebo", "Validated on physical hardware"],
     github: "https://github.com/KiranSastha/SLAM-Wheeled-Robot",
-    image: "/images/RRT vs RRT*.jpg",
+  },
+  {
+    title: "Drainage Blockage Detection Robot",
+    tag: "Embedded & IoT",
+    status: "In progress",
+    result: "Final year capstone",
+    description: "Autonomous rover being designed to inspect underground drains and raise real-time blockage alerts.",
+    problem: "Underground drainage is confined and hard to inspect, so blockages are difficult to locate.",
+    solution: "Combines ultrasonic and vision-based detection with ROS2 navigation and sensor fusion.",
+    tech: ["ROS2", "ESP32", "Arduino", "Camera", "Python", "Embedded C"],
+    highlights: ["Designing the rover and alert system", "Implementing navigation for confined spaces"],
+  },
+  {
+    title: "iAttend",
+    result: "92% accuracy at 15 FPS, 100+ profiles",
+    tag: "Computer Vision",
+    description:
+      "Semi-autonomous facial recognition attendance system with real-time detection pipeline and admin dashboard for analytics.",
+    problem:
+      "Manual attendance systems consume 10-15 minutes per class, are prone to proxy entries, and lack centralized tracking.",
+    solution:
+      "Built using OpenCV for face detection, feature extraction, and recognition in real time (~1-2 sec). Integrated web-based admin dashboard with attendance stats, logs, and multi-department tracking.",
+    role:
+      "Designed end-to-end system, implemented the recognition pipeline (capture, processing, matching), and developed the admin dashboard UI with real-time updates.",
+    tech: ["OpenCV", "Python", "Face Recognition", "Web Dashboard"],
+    highlights: [
+      "Real-time detection with 92% accuracy at 15 FPS on edge hardware",
+      "Led a 4-member team",
+      "Automated logging reduces attendance time by ~80%",
+      "Dashboard supports 100+ students with attendance analytics",
+      "Status indicators: Capturing, Processing, Match Found",
+    ],
+    github: "https://github.com/KiranSastha/face-recognition-attendance-system",
+    image: "/images/iattend.jpg",
   },
   {
     title: "Waste Segregation System",
+    result: "85% accuracy across 3 waste classes",
     tag: "Embedded & IoT",
     description:
-      "Automated waste classification using multi-sensor fusion -- separating biodegradable, recyclable, and hazardous waste in real time.",
+      "Automated waste classification using multi-sensor fusion, separating biodegradable, recyclable, and hazardous waste in real time.",
     problem:
       "Over 70% of urban waste is mixed at source, making recycling inefficient, increasing landfill load, and causing environmental pollution.",
     solution:
@@ -50,29 +74,8 @@ const projects = [
     image: "/images/waste.jpg",
   },
   {
-    title: "iAttend",
-    tag: "Computer Vision",
-    description:
-      "Semi-autonomous facial recognition attendance system with real-time detection pipeline and admin dashboard for analytics.",
-    problem:
-      "Manual attendance systems consume 10--15 minutes per class, are prone to proxy entries, and lack centralized tracking.",
-    solution:
-      "Built using OpenCV for face detection, feature extraction, and recognition in real time (~1--2 sec). Integrated web-based admin dashboard with attendance stats, logs, and multi-department tracking.",
-    role:
-      "Designed end-to-end system, implemented the recognition pipeline (capture, processing, matching), and developed the admin dashboard UI with real-time updates.",
-    tech: ["OpenCV", "Python", "Face Recognition", "Web Dashboard"],
-    highlights: [
-      "Real-time detection with ~85--95% accuracy in controlled lighting",
-      "Processing pipeline: Capture, Extract, Match (~1--2 sec latency)",
-      "Automated logging reduces attendance time by ~80%",
-      "Dashboard supports 100+ students with attendance analytics",
-      "Status indicators: Capturing, Processing, Match Found",
-    ],
-    github: "https://github.com/KiranSastha/face-recognition-attendance-system",
-    image: "/images/iattend.jpg",
-  },
-  {
     title: "Smart Fertilizer System",
+    result: "25% less fertilizer overuse, presented at ICATS 2025",
     tag: "Robotics & ML",
     description:
       "Mobile robot with robotic arm that uses ML and sensor data to automate precision fertilizer application in agriculture.",
@@ -85,9 +88,9 @@ const projects = [
     tech: ["Machine Learning", "IoT", "Arduino", "Robotic Arm", "Automation"],
     highlights: [
       "4-wheel drive mobile robot for field navigation",
-      "Robotic arm with ~3--4 DOF for precise fertilizer placement",
+      "Robotic arm with ~3-4 DOF for precise fertilizer placement",
       "ML-based prediction for optimized fertilizer usage",
-      "Reduces fertilizer waste by ~20--30% (prototype estimate)",
+      "CNN disease classification at 85-92% accuracy",
       "Scalable for smart farming and precision agriculture",
     ],
     image: "/images/fertilizer.jpg",
@@ -98,14 +101,14 @@ const projects = [
     description:
       "Semi-automated 1-axis solar tracking system using hydraulic actuation and gear mechanism to maximize energy capture.",
     problem:
-      "Fixed solar panels lose up to 30--40% efficiency due to improper alignment with the sun throughout the day.",
+      "Fixed solar panels lose up to 30-40% efficiency due to improper alignment with the sun throughout the day.",
     solution:
       "DC pump + hydraulic tubing creates controlled motion; gear mechanism enables ~90° panel rotation. Adjusts orientation based on sunlight direction.",
     role:
       "Designed and fabricated complete mechanical setup, integrated pump-driven actuation, and assembled control circuitry.",
     tech: ["Hydraulics", "Mechanical Design", "Gear Mechanism", "DC Pump", "Embedded Control"],
     highlights: [
-      "~20--25% improvement in solar exposure (prototype level)",
+      "~20-25% improvement in solar exposure (prototype level)",
       "1-axis rotation with ~90° tilt capability",
       "Powered by dual 3.7V Li-ion batteries (7.4V system)",
       "Low-cost prototype under Rs.1500",
@@ -155,6 +158,14 @@ const ProjectCard = ({
       <div
         ref={tilt.ref}
         onClick={onClick}
+        role="button"
+        tabIndex={0}
+        onKeyDown={(e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            onClick();
+          }
+        }}
         onMouseMove={tilt.onMouseMove}
         onMouseLeave={(e) => {
           tilt.onMouseLeave();
@@ -205,6 +216,8 @@ const ProjectCard = ({
           <h3 className="text-xl font-semibold mb-3" style={{ color: "#f0ece0" }}>
             {p.title}
           </h3>
+
+          <p className="text-sm font-semibold mb-2" style={{ color: tagText[p.tag] }}>{p.result}</p>
 
           <p className="text-sm text-gray-500 leading-relaxed mb-5">
             {p.description}
@@ -301,7 +314,7 @@ const Projects = () => {
           className="text-xs uppercase tracking-widest mb-4"
           style={{ color: "#f5c842" }}
         >
-          -- Projects
+         , Projects
         </motion.p>
 
         {/* Heading */}
@@ -320,7 +333,7 @@ const Projects = () => {
             <span className="italic text-yellow-400">Projects</span>
           </h2>
           <p className="text-sm text-gray-500 max-w-xs md:text-right leading-relaxed">
-            Hardware meets intelligence -- a selection of builds across robotics,
+            Hardware meets intelligence, a selection of builds across robotics,
             automation, and embedded systems.
           </p>
         </motion.div>
@@ -366,6 +379,7 @@ const Projects = () => {
               {/* Close */}
               <button
                 onClick={() => setSelectedProject(null)}
+                aria-label="Close"
                 className="absolute top-5 right-5 w-8 h-8 flex items-center justify-center rounded-full border text-gray-500 hover:text-yellow-400 hover:border-yellow-400 transition-all duration-200 z-10"
                 style={{ borderColor: "rgba(255,255,255,0.1)" }}
               >
