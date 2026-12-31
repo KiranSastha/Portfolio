@@ -97,23 +97,6 @@ const Navbar = () => {
 
             <div className="w-px h-4 bg-white/10" />
 
-            {/* NIT Calicut badge */}
-            <div
-              className="inline-flex items-center gap-1.5 text-xs px-3 py-1.5 rounded-full border"
-              style={{
-                borderColor: "rgba(245,200,66,0.25)",
-                color: "#f5c842",
-                background: "rgba(245,200,66,0.06)",
-              }}
-            >
-              <span className="dot-breathe w-1.5 h-1.5 rounded-full bg-yellow-400" />
-              <span className="tracking-wider uppercase" style={{ fontSize: "10px" }}>
-                Intern @ NIT Calicut
-              </span>
-            </div>
-
-            <ThemeToggle />
-
             {/* Resume Button */}
             <a
               href="/resume.pdf"
